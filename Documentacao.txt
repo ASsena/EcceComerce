@@ -1,0 +1,22 @@
+Nome do prjeto
+	- Ecce commerce
+
+Objetivo
+	- Construir uma api de ecommerce completa para aprender .NET
+	
+Primeira funcionalidade
+	- Cadastrar usuários
+	- Consultar usuários
+
+Tecnologias iniciais
+	- .NET
+	- ASP.NET
+	- SQL Server
+	- EF Core
+
+Proximos passos
+	- Desenvolver delete e update de usuário
+	
+	
+	
+	

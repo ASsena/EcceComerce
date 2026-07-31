@@ -1,0 +1,11 @@
+@Ecommerce_HostAddress = http://localhost:5122
+
+GET {{Ecommerce_HostAddress}}/todos/
+Accept: application/json
+
+###
+
+GET {{Ecommerce_HostAddress}}/todos/1
+Accept: application/json
+
+###
